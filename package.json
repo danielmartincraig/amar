@@ -4,7 +4,7 @@
   "description": "Amazing Mechanism for Adopting Rama",
   "version": "0.0.1",
   "engines": {
-    "vscode": "^1.118.0"
+    "vscode": "^1.100.0"
   },
   "categories": [
     "Other"
@@ -13,8 +13,8 @@
   "main": "./extension.js",
   "contributes": {
     "commands": [{
-      "command": "amar.helloWorld",
-      "title": "Hello World"
+      "command": "amar.newRamaModule",
+      "title": "Amar: New Rama Module"
     }]
   },
   "scripts": {
